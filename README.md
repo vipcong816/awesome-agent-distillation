@@ -18,7 +18,7 @@ Inspired by the awesome lists Awesome-Knowledge-Distillation-of-LLMs and Awesome
 **Agent Distillation** extends classical knowledge distillation from *model-to-model* transfer to *agent-to-agent* transfer. Instead of only matching a teacher model's outputs, the student agent acquires the teacher's full task-solving behavior — planning, tool use, memory usage, error recovery, and multi-turn interaction with environments — and retains it **persistently** for future episodes. Following the taxonomy of the 2026 unified agent distillation survey (see Surveys), we organize the literature by *where the distilled knowledge lives*:
 
 <div align="center">
-  <img src="assets/taxonomy.svg" width="880"><br>
+  <img src="assets/taxonomy-v2.svg" width="880"><br>
 </div>
 <br>
 

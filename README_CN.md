@@ -19,7 +19,7 @@
 **Agent 蒸馏** 将经典知识蒸馏从 *模型到模型* 的迁移扩展到 *Agent 到 Agent* 的迁移：学生 Agent 不再仅仅拟合教师模型的输出，而是习得教师完整的任务解决行为——规划、工具调用、记忆使用、错误恢复以及与环境的多轮交互——并将其 **持久化** 用于后续任务。参照 2026 年统一综述（见「综述」一节）的分类法，本清单按 *蒸馏知识存放在哪里* 组织文献：
 
 <div align="center">
-  <img src="assets/taxonomy.svg" width="880"><br>
+  <img src="assets/taxonomy-v2.svg" width="880"><br>
 </div>
 <br>
 
