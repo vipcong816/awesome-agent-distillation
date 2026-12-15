@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  body {
+    width: 1280px; height: 640px;
+    background: linear-gradient(135deg, #0f172a 0%, #1e293b 60%, #312e81 100%);
+    font-family: "Segoe UI", "Helvetica Neue", Arial, sans-serif;
+    display: flex; flex-direction: column; justify-content: center; align-items: center;
+    color: #f8fafc; position: relative; overflow: hidden;
+  }
+  .badge-row { display: flex; gap: 14px; margin-bottom: 26px; }
+  .pill {
+    font-size: 20px; font-weight: 600; padding: 8px 22px; border-radius: 999px;
+    border: 1.5px solid rgba(255,255,255,.35); color: #e2e8f0; letter-spacing: 1px;
+  }
+  h1 {
+    font-size: 84px; font-weight: 800; letter-spacing: -1px; margin-bottom: 18px;
+    background: linear-gradient(90deg, #60a5fa, #34d399, #fbbf24);
+    -webkit-background-clip: text; background-clip: text; color: transparent;
+  }
+  .sub { font-size: 30px; color: #cbd5e1; margin-bottom: 8px; }
+  .sub-cn { font-size: 24px; color: #94a3b8; margin-bottom: 40px; }
+  .chips { display: flex; gap: 28px; margin-bottom: 44px; }
+  .chip {
+    width: 300px; padding: 20px 24px; border-radius: 16px;
+    background: rgba(255,255,255,.06); border: 1.5px solid rgba(255,255,255,.14);
+  }
+  .chip h2 { font-size: 24px; margin-bottom: 6px; }
+  .chip p { font-size: 17px; color: #cbd5e1; line-height: 1.45; }
+  .c1 h2 { color: #60a5fa; } .c2 h2 { color: #34d399; } .c3 h2 { color: #fbbf24; }
+  .footer {
+    position: absolute; bottom: 28px; font-size: 20px; color: #64748b; letter-spacing: .5px;
+  }
+</style>
+</head>
+<body>
+  <div class="badge-row">
+    <div class="pill">Awesome List</div>
+    <div class="pill">2026+ frontier</div>
+    <div class="pill">EN / 中文</div>
+  </div>
+  <h1>Awesome Agent Distillation</h1>
+  <div class="sub">Distilling teacher agents into student agents — papers, code &amp; benchmarks</div>
+  <div class="sub-cn">Agent 蒸馏精选清单：模型参数 · 外部件 · 执行框架</div>
+  <div class="chips">
+    <div class="chip c1"><h2>① Parametric</h2><p>Trajectory SFT · on-policy distillation · RL with teacher feedback</p></div>
+    <div class="chip c2"><h2>② Artifact</h2><p>Memory &amp; experience · skill libraries · tools / MCP boxes</p></div>
+    <div class="chip c3"><h2>③ Harness</h2><p>Workflows · agent graphs · routing &amp; recovery logic</p></div>
+  </div>
+  <div class="footer">github.com/vipcong816/awesome-agent-distillation</div>
+</body>
+</html>
