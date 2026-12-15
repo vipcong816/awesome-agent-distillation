@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="400" viewBox="0 0 960 400" font-family="Segoe UI, Helvetica, Arial, sans-serif">
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#6b7280"/>
+    </marker>
+  </defs>
+
+  <!-- background -->
+  <rect x="0" y="0" width="960" height="400" rx="12" fill="#f8fafc"/>
+
+  <!-- Teacher agent -->
+  <rect x="24" y="140" width="200" height="120" rx="12" fill="#111827"/>
+  <text x="124" y="180" text-anchor="middle" font-size="20" font-weight="700" fill="#ffffff">Teacher Agent</text>
+  <text x="124" y="206" text-anchor="middle" font-size="12.5" fill="#d1d5db">frontier LLM + tools</text>
+  <text x="124" y="224" text-anchor="middle" font-size="12.5" fill="#d1d5db">trajectories · feedback</text>
+  <text x="124" y="242" text-anchor="middle" font-size="12.5" fill="#d1d5db">memory · skills · workflows</text>
+
+  <!-- arrows teacher -> lanes -->
+  <line x1="224" y1="200" x2="284" y2="96" stroke="#6b7280" stroke-width="1.8" marker-end="url(#arrow)"/>
+  <line x1="224" y1="200" x2="284" y2="200" stroke="#6b7280" stroke-width="1.8" marker-end="url(#arrow)"/>
+  <line x1="224" y1="200" x2="284" y2="304" stroke="#6b7280" stroke-width="1.8" marker-end="url(#arrow)"/>
+
+  <!-- Lane 1: Parametric -->
+  <rect x="288" y="48" width="380" height="96" rx="12" fill="#eff6ff" stroke="#2563eb" stroke-width="1.6"/>
+  <text x="306" y="76" font-size="17" font-weight="700" fill="#1d4ed8">` Parametric Distillation ’ Model</text>
+  <text x="306" y="100" font-size="12.5" fill="#1e40af">SFT on teacher trajectories · on-policy distillation</text>
+  <text x="306" y="118" font-size="12.5" fill="#1e40af">RL with teacher feedback · step / turn-level credit</text>
+  <text x="306" y="136" font-size="11.5" font-style="italic" fill="#3b82f6">knowledge persists in: weights, adapters, policies</text>
+
+  <!-- Lane 2: Artifact -->
+  <rect x="288" y="152" width="380" height="96" rx="12" fill="#ecfdf5" stroke="#059669" stroke-width="1.6"/>
+  <text x="306" y="180" font-size="17" font-weight="700" fill="#047857">a Artifact Distillation ’ Resources</text>
+  <text x="306" y="204" font-size="12.5" fill="#065f46">experience &amp; memory · skill libraries</text>
+  <text x="306" y="222" font-size="12.5" fill="#065f46">reusable tools · MCP boxes · guidelines</text>
+  <text x="306" y="240" font-size="11.5" font-style="italic" fill="#10b981">knowledge persists in: editable, reusable artifacts</text>
+
+  <!-- Lane 3: Harness -->
+  <rect x="288" y="256" width="380" height="96" rx="12" fill="#fffbeb" stroke="#d97706" stroke-width="1.6"/>
+  <text x="306" y="284" font-size="17" font-weight="700" fill="#b45309">b Harness Distillation ’ Execution</text>
+  <text x="306" y="308" font-size="12.5" fill="#92400e">workflows &amp; agent graphs · controllers</text>
+  <text x="306" y="326" font-size="12.5" fill="#92400e">routing, verification &amp; recovery logic</text>
+  <text x="306" y="344" font-size="11.5" font-style="italic" fill="#f59e0b">knowledge persists in: runtime structure &amp; control</text>
+
+  <!-- arrows lanes -> student -->
+  <line x1="668" y1="96" x2="728" y2="176" stroke="#6b7280" stroke-width="1.8" marker-end="url(#arrow)"/>
+  <line x1="668" y1="200" x2="728" y2="200" stroke="#6b7280" stroke-width="1.8" marker-end="url(#arrow)"/>
+  <line x1="668" y1="304" x2="728" y2="224" stroke="#6b7280" stroke-width="1.8" marker-end="url(#arrow)"/>
+
+  <!-- Student agent -->
+  <rect x="732" y="140" width="204" height="120" rx="12" fill="#4c1d95"/>
+  <text x="834" y="180" text-anchor="middle" font-size="20" font-weight="700" fill="#ffffff">Student Agent</text>
+  <text x="834" y="206" text-anchor="middle" font-size="12.5" fill="#ddd6fe">smaller · open-source</text>
+  <text x="834" y="224" text-anchor="middle" font-size="12.5" fill="#ddd6fe">cheaper to deploy</text>
+  <text x="834" y="242" text-anchor="middle" font-size="12.5" fill="#ddd6fe">continually self-evolving</text>
+
+  <!-- caption -->
+  <text x="480" y="384" text-anchor="middle" font-size="12" fill="#6b7280">Taxonomy of Agent Distillation by knowledge substrate (following Luo et al., arXiv:2609.36630)</text>
+</svg>
