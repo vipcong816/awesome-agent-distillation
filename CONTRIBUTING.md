@@ -4,13 +4,15 @@ Thank you for your interest in contributing! This list aims to be a high-quality
 
 ## What belongs here
 
+> 📌 **Date scope**: only works **first released in 2026 or later** (by first public preprint / publication date).
+
 A paper or resource is in scope if it concerns **persistent transfer of task-solving knowledge from a teacher agent to a student agent**, where the knowledge is retained in at least one of the three substrates:
 
 1. **Model (Parametric)** — trajectory SFT / agent tuning, on-policy distillation, RL with teacher feedback;
 2. **Artifact** — distilled memory, experience, skills, tools / MCP boxes, guidelines;
 3. **Harness** — distilled workflows, agent graphs, controllers, routing & recovery logic.
 
-Foundational works (classical KD, imitation learning, reasoning distillation), agentic benchmarks used to evaluate distilled students, and training frameworks are also welcome.
+2026+ agentic benchmarks used to evaluate distilled students are also welcome.
 
 > Inference-time prompting tricks, multi-agent collaboration, and feedback that leaves **no persistent change** in the student are generally *out of scope*.
 
