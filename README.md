@@ -13,7 +13,7 @@ The first curated collection of papers and resources on **Agent Distillation** �
 
 > 📌 **Scope**: frontier-focused — only works **first released in 2026 or later** are listed.
 
-*Inspired by the awesome lists Awesome-Knowledge-Distillation-of-LLMs and Awesome-LLM-On-Policy-Distillation (see Related Lists). Welcome to star ⭐️ this repo to keep track of the updates.*
+Inspired by the awesome lists Awesome-Knowledge-Distillation-of-LLMs and Awesome-LLM-On-Policy-Distillation (see Related Lists). Welcome to star ⭐️ this repo to keep track of the updates.
 
 **Agent Distillation** extends classical knowledge distillation from *model-to-model* transfer to *agent-to-agent* transfer. Instead of only matching a teacher model's outputs, the student agent acquires the teacher's full task-solving behavior — planning, tool use, memory usage, error recovery, and multi-turn interaction with environments — and retains it **persistently** for future episodes. Following the taxonomy of the 2026 unified agent distillation survey (see Surveys), we organize the literature by *where the distilled knowledge lives*:
 
