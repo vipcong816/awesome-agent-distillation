@@ -8,6 +8,8 @@
 
 <p align="center"><sub>93 entries · 30+ with code · Updated 2026-12-15</sub></p>
 
+<p align="center"><b>English</b> | <b>[中文](README_CN.md)</b></p>
+
 A curated collection of papers, codebases, and resources on **Agent Distillation** — transferring task-solving competence from a **teacher agent** (e.g., a frontier-LLM agent) to a **student agent** (smaller, open-source, or self-evolving), so that the knowledge persists in the student's **model parameters**, **artifacts** (memory / skills / tools), or **harness** (workflows & execution logic).
 
 *Inspired by [Awesome-Knowledge-Distillation-of-LLMs](https://github.com/Tebmer/Awesome-Knowledge-Distillation-of-LLMs) and [Awesome-LLM-On-Policy-Distillation](https://github.com/nick7nlp/Awesome-LLM-On-Policy-Distillation). Welcome to star ⭐️ this repo to keep track of the updates.*
